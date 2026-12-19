@@ -133,6 +133,9 @@ An immersive 3D & 2D family library web app built with Three.js, Vite, and Pocke
 </td>
 <td width="50%">
 
+**[Spoonful](https://github.com/AliBazoubandi/Spoonful)**
+
+Offline-first Persian/RTL calorie, macro, and weight tracker built with Flutter for Android & Windows — featuring Iranian dishes, household spoon units, Jalali calendar history, and LLM/CSV exports.
 </td>
 <td width="50%">
 
